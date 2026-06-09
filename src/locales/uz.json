@@ -1,0 +1,132 @@
+{
+  "nav": {
+    "home": "Bosh Sahifa",
+    "about": "Haqimda",
+    "skills": "Texnologiyalar",
+    "projects": "Loyihalar",
+    "certificates": "Sertifikatlar",
+    "contact": "Aloqa",
+    "en": "English",
+    "uz": "O'zbekcha",
+    "ru": "Русский"
+  },
+  "hero": {
+    "title1": "SHAMSHOD",
+    "title2": "UMAROV",
+    "role": "Frontend Dasturchi",
+    "role_ai": "& AI Muhandisi",
+    "subtitle": "Insonlarga qulay dizayn va sun'iy intellektni birlashtirish",
+    "view_work": "Ishlarimni ko'rish",
+    "talk": "Suhbatlashish"
+  },
+  "about": {
+    "subtitle": "Haqimda",
+    "title1": "Raqamli",
+    "title2": "Tajribalar Yaratish",
+    "desc1": "Men dizayn va ma'lumotlar kesishmasida yashaydigan ishtiyoqli dasturchiman. Mening tajribam - qulay interfeyslar kuchli sun'iy intellekt bilan uchrashadigan to'liq dasturlarni yaratishdir. Men murakkab muammolarni nafis kod yordamida hal qilishni yaxshi ko'raman.",
+    "desc2": "Zamonaviy veb-framworklar bo'yicha tajriba va estetikaga bo'lgan yuksak e'tibor bilan men shunchaki ishlaydigan emas, balki esda qolarli raqamli mahsulotlarni yarataman. Har bir loyihaga sifat va yaratuvchi nuqtai nazaridan yondashiladi.",
+    "features": {
+      "clean_code": {
+        "title": "Toza Kod",
+        "desc": "Qo'llab-quvvatlanadigan, kengaytiriladigan va o'qilishi oson kod yozish mening falsafamning asosidir."
+      },
+      "ai_integration": {
+        "title": "AI Integratsiyasi",
+        "desc": "Mashinali o'qitish imkoniyatlarini moslashuvchan veb-interfeyslarga uzluksiz uyg'unlashtirish."
+      },
+      "pixel_perfect": {
+        "title": "Piksel Mukammalligi",
+        "desc": "Murakkab dizaynlarni mukammal, moslashuvchan, interaktiv tajribalarga aylantirish."
+      }
+    }
+  },
+  "skills": {
+    "subtitle": "Texnologiyalar",
+    "title1": "Dasturlar &",
+    "title2": "Texnologiyalar"
+  },
+  "projects": {
+    "subtitle": "Portfolio",
+    "title1": "Tanlangan",
+    "title2": "Ishlar",
+    "view_project": "Loyihani Ko'rish"
+  },
+  "contact": {
+    "subtitle": "Bog'lanish",
+    "title1": "Suhbatni",
+    "title2": "Boshlash",
+    "name": "Ismingiz",
+    "name_placeholder": "Eshmat Toshmatov",
+    "email": "Pochtangiz",
+    "email_placeholder": "eshmat@misol.uz",
+    "subject": "Mavzu",
+    "subject_placeholder": "Qanday yordam bera olaman?",
+    "message": "Xabar",
+    "message_placeholder": "Loyihangiz haqida so'zlab bering...",
+    "send": "Xabarni jo'natish",
+    "info_title": "Aloqa Ma'lumotlari",
+    "info_desc": "Hozirda yangi imkoniyatlar uchun ochiqman. Savolingiz bo'ladimi yoki shunchaki salomlashmoqchi bo'lsangiz ham, men aloqaga chiqaman.",
+    "email_label": "Elektron pochta",
+    "location_label": "Manzil",
+    "location_value": "38.2732° N, 67.8578° E (Denov, Surxondaryo, O'zbekiston)"
+  },
+  "code": {
+    "header": "shamshod.ts — Portfolio maydoni",
+    "run": "Profilni Ishga Tushirish",
+    "view": "Loyihalarni Ko'rish"
+  },
+  "badges": [
+    "Idrok.uz'ni yaratyapman",
+    "Frontend Dasturchi",
+    "AI Asoschisi",
+    "Startap Yaratuvchisi",
+    "AI Ofisini qurmoqdaman",
+    "React va Next.js Dasturchisi",
+    "Har kuni o'rganaman",
+    "Hamkorlikka tayyorman",
+    "Mahsulotlarni tez yetkazib beraman",
+    "Kelajakni loyihalashtirish",
+    "Ta'lim texnologiyalarini yaratish",
+    "AI Yechimlarini yaratish",
+    "Katta narsa ustida ishlayapman",
+    "Hozirda kod yozyapman",
+    "O'zbekistonda joylashganman",
+    "Kattaroq orzu qilish"
+  ],
+  "certificates": {
+    "badge": "Tasdiqlangan Sertifikatlar",
+    "title": "Sertifikatlar & Yutuqlar",
+    "subtitle": "Kasbiy sertifikatlar, yutuqlar va o'rganish sayohati.",
+    "view_details": "Sertifikatni ko'rish",
+    "back_to_portfolio": "Portfolioga qaytish",
+    "back_to_certificates": "Sertifikatlarga qaytish",
+    "program_details": "Dastur spetsifikatsiyasi",
+    "skills_earned": "Egallangan ko'nikmalar",
+    "credential_id": "Hujjat identifikatori",
+    "copied": "Nusxalandi",
+    "copy": "Nusxalash",
+    "download": "Faylni yuklab olish",
+    "back": "Ro'yxatga qaytish",
+    "zoom_hint": "Maslahat: Muhrni kattalashtirish uchun yuqori o'ng burchakdagi boshqaruv panelidan foydalaning.",
+    "items": {
+      "frontend-development": {
+        "title": "Frontend Dasturlash Sertifikati",
+        "issuer": "Yagona IT Akademiyasi",
+        "description": "Murakkab moslashuvchan interfeyslar, chuqur React holat mashinalari, zamonaviy uslubiy ish oqimlari, tizimni optimallashtirish va samarali komponentlar hayotiy siklini o'z ichiga olgan keng qamrovli frontend muhandisligi sertifikati.",
+        "category": "Frontend"
+      },
+      "advanced-javascript": {
+        "title": "Mukammal JavaScript & TypeScript Kursi",
+        "issuer": "O'zbekiston Texnologiyalar Akademiyasi",
+        "description": "Sinxron/asinxron bajarilish sikllari, JS loyihalash andozalari, leksik yopilishlar, xotirani boshqarish, qat'iy tip turlari modeli, umumiy uskunalar va korporativ miqyosdagi statik kompilyatsiyaga chuqur kirib borish.",
+        "category": "Dasturlash Tillari"
+      },
+      "ai-integration-engineer": {
+        "title": "Sun'iy Intellekt Integratsiyasi Muhandisligi",
+        "issuer": "Global AI Hub",
+        "description": "Inson interfeyslarini zamonaviy LLM aqlli tizimlari bilan bog'lashga qaratilgan. Server tomonidagi oqimli uzatish quvurlari, embedding vektor so'rovlari, moslashtirilgan modellarni sozlash va tizim yo'riqnomalarini joriy etish.",
+        "category": "AI & Innovatsiyalar"
+      }
+    }
+  }
+}

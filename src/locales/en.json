@@ -1,0 +1,132 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "certificates": "Certificates",
+    "contact": "Contact",
+    "en": "English",
+    "uz": "O'zbekcha",
+    "ru": "Русский"
+  },
+  "hero": {
+    "title1": "SHAMSHOD",
+    "title2": "UMAROV",
+    "role": "Frontend Developer",
+    "role_ai": "& AI Engineer",
+    "subtitle": "Bridging human-centric design with neural intelligence",
+    "view_work": "View My Work",
+    "talk": "Let's Talk"
+  },
+  "about": {
+    "subtitle": "About Me",
+    "title1": "Architecting",
+    "title2": "Digital Experiences",
+    "desc1": "I am a passionate developer who lives at the intersection of design and data. My expertise lies in building complete, end-to-end applications where intuitive user interfaces meet powerful artificial intelligence backends. I thrive on solving complex problems with elegant code.",
+    "desc2": "With experience in modern web frameworks and a keen eye for aesthetics, I create digital products that are not just functional, but memorable. Every project is approached with a commitment to quality and a builder's mindset.",
+    "features": {
+      "clean_code": {
+        "title": "Clean Code",
+        "desc": "Writing maintainable, scalable, and legible code is at the core of my philosophy."
+      },
+      "ai_integration": {
+        "title": "AI Integration",
+        "desc": "Seamlessly blending machine learning capabilities into responsive web interfaces."
+      },
+      "pixel_perfect": {
+        "title": "Pixel Perfect",
+        "desc": "Translating complex designs into flawless, responsive, interactive experiences."
+      }
+    }
+  },
+  "skills": {
+    "subtitle": "Tech Stack",
+    "title1": "Tools &",
+    "title2": "Technologies"
+  },
+  "projects": {
+    "subtitle": "Portfolio",
+    "title1": "Selected",
+    "title2": "Works",
+    "view_project": "View Project"
+  },
+  "contact": {
+    "subtitle": "Get In Touch",
+    "title1": "Start A",
+    "title2": "Conversation",
+    "name": "Your Name",
+    "name_placeholder": "John Doe",
+    "email": "Your Email",
+    "email_placeholder": "john@example.com",
+    "subject": "Subject",
+    "subject_placeholder": "How can I help you?",
+    "message": "Message",
+    "message_placeholder": "Tell me about your project...",
+    "send": "Send Message",
+    "info_title": "Contact Information",
+    "info_desc": "I'm currently open for new opportunities. Whether you have a question or just want to say hi, I'll return your call.",
+    "email_label": "Email",
+    "location_label": "Location",
+    "location_value": "38.2732° N, 67.8578° E (Denau, Surxondaryo, Uzbekistan)"
+  },
+  "code": {
+    "header": "shamshod.ts — Portfolio workspace",
+    "run": "Run Profile",
+    "view": "View Projects"
+  },
+  "badges": [
+    "Building Idrok.uz",
+    "Frontend Developer",
+    "AI Founder",
+    "Startup Builder",
+    "Building AI Office",
+    "React & Next.js Developer",
+    "Learning Every Day",
+    "Open to Collaboration",
+    "Shipping Products Fast",
+    "Designing the Future",
+    "Building Education Technology",
+    "Creating AI Solutions",
+    "Working on Something Big",
+    "Currently Coding",
+    "Based in Uzbekistan",
+    "Dreaming Bigger Every Day"
+  ],
+  "certificates": {
+    "badge": "Verified Credentials",
+    "title": "Certificates & Achievements",
+    "subtitle": "Professional certifications, achievements and learning journey.",
+    "view_details": "View Full Certificate",
+    "back_to_portfolio": "Back to Portfolio",
+    "back_to_certificates": "Back to Certificates",
+    "program_details": "Program Specification",
+    "skills_earned": "Acquired Proficiencies",
+    "credential_id": "Credential Seal ID",
+    "copied": "Copied",
+    "copy": "Copy",
+    "download": "Download File",
+    "back": "Back to List",
+    "zoom_hint": "Tip: Use control bar on top right to zoom the original seal.",
+    "items": {
+      "frontend-development": {
+        "title": "Frontend Development Certificate",
+        "issuer": "Yagona IT Academy",
+        "description": "Comprehensive frontend engineering certificate covering advanced responsive interfaces, deep React state machines, modern style workflows, system optimizations, and fluid component lifecycle practices.",
+        "category": "Frontend"
+      },
+      "advanced-javascript": {
+        "title": "Advanced JavaScript & TypeScript Mastery",
+        "issuer": "Tech Academy Uzbekistan",
+        "description": "Deep dive into synchronous/asynchronous runtime cycles, JS design patterns, lexical closures, memory management, strict type modeling, generic utilities, and enterprise scale static compilation.",
+        "category": "Languages"
+      },
+      "ai-integration-engineer": {
+        "title": "AI Integration & Machine Learning Web Systems",
+        "issuer": "Global AI Hub",
+        "description": "Focused on bridging human interfaces with modern LLM intelligence. Implemented server-side streaming pipelines, embeddings vector queries, custom model tuning, and structured system guidelines.",
+        "category": "AI & Innovation"
+      }
+    }
+  }
+}
